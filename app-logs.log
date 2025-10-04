@@ -1,0 +1,200 @@
+2025-09-24T12:20:28.6155558Z Container start method called.
+2025-09-24T12:20:28.6208863Z Establishing network.
+2025-09-24T12:20:28.6215354Z Pulling image: appsvc/node:22-lts_20250724.2.tuxprod.
+2025-09-24T12:20:42.0148614Z Image appsvc/node:22-lts_20250724.2.tuxprod is pulled from registry 10.1.0.6:13209
+2025-09-24T12:20:42.0171130Z Container is starting.
+2025-09-24T12:20:42.0178024Z Establishing user namespace if not established already.
+2025-09-24T12:20:42.0182049Z Establishing network if not established already.
+2025-09-24T12:20:42.0183532Z Mounting volumes.
+2025-09-24T12:20:42.0196974Z Nested mountpoint 
+2025-09-24T12:20:42.0246400Z Nested mountpoint volatile/logs
+2025-09-24T12:20:42.0285876Z Nested mountpoint 
+2025-09-24T12:20:42.0750435Z Nested mountpoint 
+2025-09-24T12:20:42.0771542Z Nested mountpoint 
+2025-09-24T12:20:45.6703512Z Creating container.
+2025-09-24T12:20:45.6709496Z Creating pipes for streaming container io.
+2025-09-24T12:20:45.6714777Z Creating stdout named pipe at /podr/container/pipe/17d20f27bcc5_microsoft-office365-auth-2024/stdout_432e89454d9e4001acde4f38c62e60a7.
+2025-09-24T12:20:45.6732063Z Successfully created stdout named pipe at: /podr/container/pipe/17d20f27bcc5_microsoft-office365-auth-2024/stdout_432e89454d9e4001acde4f38c62e60a7.
+2025-09-24T12:20:45.6733925Z Opening named pipe /podr/container/pipe/17d20f27bcc5_microsoft-office365-auth-2024/stdout_432e89454d9e4001acde4f38c62e60a7 for reading in non-blocking mode.
+2025-09-24T12:20:45.6736681Z Successfully opened named pipe: /podr/container/pipe/17d20f27bcc5_microsoft-office365-auth-2024/stdout_432e89454d9e4001acde4f38c62e60a7.
+2025-09-24T12:20:45.6737819Z Successfully removed non-blocking flag from /podr/container/pipe/17d20f27bcc5_microsoft-office365-auth-2024/stdout_432e89454d9e4001acde4f38c62e60a7.
+2025-09-24T12:20:45.6738849Z Creating stderr named pipe at /podr/container/pipe/17d20f27bcc5_microsoft-office365-auth-2024/stderr_28a2f2384334470c89a8fc714fa99ba7.
+2025-09-24T12:20:45.6740424Z Successfully created stderr named pipe at: /podr/container/pipe/17d20f27bcc5_microsoft-office365-auth-2024/stderr_28a2f2384334470c89a8fc714fa99ba7.
+2025-09-24T12:20:45.6741876Z Opening named pipe /podr/container/pipe/17d20f27bcc5_microsoft-office365-auth-2024/stderr_28a2f2384334470c89a8fc714fa99ba7 for reading in non-blocking mode.
+2025-09-24T12:20:45.6743572Z Successfully opened named pipe: /podr/container/pipe/17d20f27bcc5_microsoft-office365-auth-2024/stderr_28a2f2384334470c89a8fc714fa99ba7.
+2025-09-24T12:20:45.6744698Z Successfully removed non-blocking flag from /podr/container/pipe/17d20f27bcc5_microsoft-office365-auth-2024/stderr_28a2f2384334470c89a8fc714fa99ba7.
+2025-09-24T12:20:45.6747240Z Creating container with image: appsvc/node:22-lts_20250724.2.tuxprod from registry: 10.1.0.6:13209 and fully qualified image name: 10.1.0.6:13209/appsvc/node:22-lts_20250724.2.tuxprod
+2025-09-24T12:20:45.9887842Z Starting container: 17d20f27bcc5_microsoft-office365-auth-2024.
+2025-09-24T12:20:46.0158618Z Starting watchers and probes.
+2025-09-24T12:20:46.0185030Z Starting metrics collection.
+2025-09-24T12:20:46.0186802Z Container is running.
+2025-09-24T12:20:46.0580125Z Container start method finished after 17440 ms.
+2025-09-24T12:20:52.1315166Z Site startup probe succeeded after 6.0315614 seconds.
+2025-09-24T12:20:52.1699930Z Site is running with deployment version: abd0de45-c079-4346-be2b-922298209efd
+2025-09-24T12:20:52.1707546Z Site started.
+2025-09-24T12:20:52.2153754Z Site is running with patch version: 22.17.0
+2025-09-24T13:51:09.5560447Z Container start method called.
+2025-09-24T13:51:09.5621042Z Establishing network.
+2025-09-24T13:51:09.5642523Z Pulling image: appsvc/node:22-lts_20250724.2.tuxprod.
+2025-09-24T13:51:10.0851475Z Container is starting.
+2025-09-24T13:51:10.0860788Z Establishing user namespace if not established already.
+2025-09-24T13:51:10.0862322Z Establishing network if not established already.
+2025-09-24T13:51:10.0864548Z Mounting volumes.
+2025-09-24T13:51:10.0918460Z Nested mountpoint 
+2025-09-24T13:51:10.1252215Z Nested mountpoint volatile/logs
+2025-09-24T13:51:10.1272480Z Nested mountpoint 
+2025-09-24T13:51:10.1358948Z Nested mountpoint 
+2025-09-24T13:51:10.1367435Z Nested mountpoint 
+2025-09-24T13:51:10.3290306Z Creating container.
+2025-09-24T13:51:10.3291887Z Creating pipes for streaming container io.
+2025-09-24T13:51:10.3292845Z Creating stdout named pipe at /podr/container/pipe/14a5c6cc482d_microsoft-office365-auth-2024/stdout_266b5bd15ac14acdac507142416ba2d6.
+2025-09-24T13:51:10.3394181Z Successfully created stdout named pipe at: /podr/container/pipe/14a5c6cc482d_microsoft-office365-auth-2024/stdout_266b5bd15ac14acdac507142416ba2d6.
+2025-09-24T13:51:10.3402076Z Opening named pipe /podr/container/pipe/14a5c6cc482d_microsoft-office365-auth-2024/stdout_266b5bd15ac14acdac507142416ba2d6 for reading in non-blocking mode.
+2025-09-24T13:51:10.3403726Z Successfully opened named pipe: /podr/container/pipe/14a5c6cc482d_microsoft-office365-auth-2024/stdout_266b5bd15ac14acdac507142416ba2d6.
+2025-09-24T13:51:10.3405047Z Successfully removed non-blocking flag from /podr/container/pipe/14a5c6cc482d_microsoft-office365-auth-2024/stdout_266b5bd15ac14acdac507142416ba2d6.
+2025-09-24T13:51:10.3406367Z Creating stderr named pipe at /podr/container/pipe/14a5c6cc482d_microsoft-office365-auth-2024/stderr_07a3bfed8e864b709d4de8f992bbca48.
+2025-09-24T13:51:10.3411655Z Successfully created stderr named pipe at: /podr/container/pipe/14a5c6cc482d_microsoft-office365-auth-2024/stderr_07a3bfed8e864b709d4de8f992bbca48.
+2025-09-24T13:51:10.3413343Z Opening named pipe /podr/container/pipe/14a5c6cc482d_microsoft-office365-auth-2024/stderr_07a3bfed8e864b709d4de8f992bbca48 for reading in non-blocking mode.
+2025-09-24T13:51:10.3415630Z Successfully opened named pipe: /podr/container/pipe/14a5c6cc482d_microsoft-office365-auth-2024/stderr_07a3bfed8e864b709d4de8f992bbca48.
+2025-09-24T13:51:10.3421373Z Successfully removed non-blocking flag from /podr/container/pipe/14a5c6cc482d_microsoft-office365-auth-2024/stderr_07a3bfed8e864b709d4de8f992bbca48.
+2025-09-24T13:51:10.3430465Z Creating container with image: appsvc/node:22-lts_20250724.2.tuxprod from registry: 10.1.0.6:13209 and fully qualified image name: 10.1.0.6:13209/appsvc/node:22-lts_20250724.2.tuxprod
+2025-09-24T13:51:10.7813927Z Starting container: 14a5c6cc482d_microsoft-office365-auth-2024.
+2025-09-24T13:51:10.8203404Z Starting watchers and probes.
+2025-09-24T13:51:10.8237848Z Starting metrics collection.
+2025-09-24T13:51:10.8257529Z Container is running.
+2025-09-24T13:51:10.8663057Z Container start method finished after 1309 ms.
+2025-09-24T13:51:19.9332793Z Site startup probe succeeded after 9.0490859 seconds.
+2025-09-24T13:51:19.9551597Z Site is running with deployment version: 0edf8b58-62e2-4bb6-955e-bcfc50da1530
+2025-09-24T13:51:19.9562021Z Site started.
+2025-09-24T13:51:19.9573931Z Site is running with patch version: 22.17.0
+2025-09-24T13:51:40.5348979Z Container is terminating. Grace period: 5 seconds.
+2025-09-24T13:51:40.6302975Z Stop and delete container. Retry count = 0
+2025-09-24T13:51:40.6327810Z Stopping container: 17d20f27bcc5_microsoft-office365-auth-2024.
+2025-09-24T13:51:45.6590169Z Deleting container: 17d20f27bcc5_microsoft-office365-auth-2024. Retry count = 0
+2025-09-24T13:51:45.8351910Z Container spec TerminationMessagePolicy  path 
+2025-09-24T13:51:45.8420631Z Container is terminated. Total time elapsed: 5305 ms.
+2025-09-24T13:51:45.8497128Z Site: microsoft-office365-auth-2024 stopped.
+2025-09-24T13:56:50.1560122Z Container start method called.
+2025-09-24T13:56:50.1567177Z Establishing network.
+2025-09-24T13:56:50.1568719Z Pulling image: appsvc/node:22-lts_20250724.2.tuxprod.
+2025-09-24T13:56:50.7174009Z Image appsvc/node:22-lts_20250724.2.tuxprod is pulled from registry 10.1.0.4:13209
+2025-09-24T13:56:50.7187480Z Container is starting.
+2025-09-24T13:56:50.7189270Z Establishing user namespace if not established already.
+2025-09-24T13:56:50.7190496Z Establishing network if not established already.
+2025-09-24T13:56:50.7191671Z Mounting volumes.
+2025-09-24T13:56:50.7211991Z Nested mountpoint 
+2025-09-24T13:56:50.7338614Z Nested mountpoint volatile/logs
+2025-09-24T13:56:50.7449543Z Nested mountpoint 
+2025-09-24T13:56:50.7591375Z Nested mountpoint 
+2025-09-24T13:56:50.7603890Z Nested mountpoint 
+2025-09-24T13:56:50.9131793Z Creating container.
+2025-09-24T13:56:50.9141845Z Creating pipes for streaming container io.
+2025-09-24T13:56:50.9143349Z Creating stdout named pipe at /podr/container/pipe/ffaa8d3a09bb_microsoft-office365-auth-2024/stdout_6c50659e34ef4c8bb789944df7d96450.
+2025-09-24T13:56:50.9359054Z Successfully created stdout named pipe at: /podr/container/pipe/ffaa8d3a09bb_microsoft-office365-auth-2024/stdout_6c50659e34ef4c8bb789944df7d96450.
+2025-09-24T13:56:50.9360581Z Opening named pipe /podr/container/pipe/ffaa8d3a09bb_microsoft-office365-auth-2024/stdout_6c50659e34ef4c8bb789944df7d96450 for reading in non-blocking mode.
+2025-09-24T13:56:50.9362405Z Successfully opened named pipe: /podr/container/pipe/ffaa8d3a09bb_microsoft-office365-auth-2024/stdout_6c50659e34ef4c8bb789944df7d96450.
+2025-09-24T13:56:50.9363687Z Successfully removed non-blocking flag from /podr/container/pipe/ffaa8d3a09bb_microsoft-office365-auth-2024/stdout_6c50659e34ef4c8bb789944df7d96450.
+2025-09-24T13:56:50.9365159Z Creating stderr named pipe at /podr/container/pipe/ffaa8d3a09bb_microsoft-office365-auth-2024/stderr_b6eb6e0942734a1c9cb84b62c5347f07.
+2025-09-24T13:56:50.9366951Z Successfully created stderr named pipe at: /podr/container/pipe/ffaa8d3a09bb_microsoft-office365-auth-2024/stderr_b6eb6e0942734a1c9cb84b62c5347f07.
+2025-09-24T13:56:50.9368115Z Opening named pipe /podr/container/pipe/ffaa8d3a09bb_microsoft-office365-auth-2024/stderr_b6eb6e0942734a1c9cb84b62c5347f07 for reading in non-blocking mode.
+2025-09-24T13:56:50.9369706Z Successfully opened named pipe: /podr/container/pipe/ffaa8d3a09bb_microsoft-office365-auth-2024/stderr_b6eb6e0942734a1c9cb84b62c5347f07.
+2025-09-24T13:56:50.9370952Z Successfully removed non-blocking flag from /podr/container/pipe/ffaa8d3a09bb_microsoft-office365-auth-2024/stderr_b6eb6e0942734a1c9cb84b62c5347f07.
+2025-09-24T13:56:50.9381512Z Creating container with image: appsvc/node:22-lts_20250724.2.tuxprod from registry: 10.1.0.4:13209 and fully qualified image name: 10.1.0.4:13209/appsvc/node:22-lts_20250724.2.tuxprod
+2025-09-24T13:56:52.2132758Z Starting container: ffaa8d3a09bb_microsoft-office365-auth-2024.
+2025-09-24T13:56:52.2310751Z Starting watchers and probes.
+2025-09-24T13:56:52.2318769Z Starting metrics collection.
+2025-09-24T13:56:52.2325605Z Container is running.
+2025-09-24T13:56:52.2538524Z Container start method finished after 2097 ms.
+2025-09-24T13:56:58.2947170Z Site startup probe succeeded after 6.0281941 seconds.
+2025-09-24T13:56:58.3104794Z Site is running with deployment version: 9655e31c-9d15-47a8-b4e8-267883b055b5
+2025-09-24T13:56:58.3115311Z Site started.
+2025-09-24T13:56:58.3131746Z Site is running with patch version: 22.17.0
+2025-09-24T13:57:18.3330030Z Container is terminating. Grace period: 5 seconds.
+2025-09-24T13:57:18.3777530Z Stop and delete container. Retry count = 0
+2025-09-24T13:57:18.3785455Z Stopping container: 14a5c6cc482d_microsoft-office365-auth-2024.
+2025-09-24T13:57:23.4080180Z Deleting container: 14a5c6cc482d_microsoft-office365-auth-2024. Retry count = 0
+2025-09-24T13:57:23.5305635Z Container spec TerminationMessagePolicy  path 
+2025-09-24T13:57:23.5309306Z Container is terminated. Total time elapsed: 5197 ms.
+2025-09-24T13:57:23.5310020Z Site: microsoft-office365-auth-2024 stopped.
+2025-09-24T14:01:00.9546392Z Container start method called.
+2025-09-24T14:01:00.9602332Z Establishing network.
+2025-09-24T14:01:00.9603908Z Pulling image: appsvc/node:22-lts_20250724.2.tuxprod.
+2025-09-24T14:01:01.1575639Z Container is starting.
+2025-09-24T14:01:01.1577022Z Establishing user namespace if not established already.
+2025-09-24T14:01:01.1581684Z Establishing network if not established already.
+2025-09-24T14:01:01.1589853Z Mounting volumes.
+2025-09-24T14:01:01.1613263Z Nested mountpoint 
+2025-09-24T14:01:01.1628589Z Nested mountpoint volatile/logs
+2025-09-24T14:01:01.1669127Z Nested mountpoint 
+2025-09-24T14:01:01.1694646Z Nested mountpoint 
+2025-09-24T14:01:01.1704341Z Nested mountpoint 
+2025-09-24T14:01:01.3154405Z Creating container.
+2025-09-24T14:01:01.3167594Z Creating pipes for streaming container io.
+2025-09-24T14:01:01.3169276Z Creating stdout named pipe at /podr/container/pipe/4f7af3448492_microsoft-office365-auth-2024/stdout_882bfd7f35c24834b8537b59a6115f36.
+2025-09-24T14:01:01.3200707Z Successfully created stdout named pipe at: /podr/container/pipe/4f7af3448492_microsoft-office365-auth-2024/stdout_882bfd7f35c24834b8537b59a6115f36.
+2025-09-24T14:01:01.3202222Z Opening named pipe /podr/container/pipe/4f7af3448492_microsoft-office365-auth-2024/stdout_882bfd7f35c24834b8537b59a6115f36 for reading in non-blocking mode.
+2025-09-24T14:01:01.3203983Z Successfully opened named pipe: /podr/container/pipe/4f7af3448492_microsoft-office365-auth-2024/stdout_882bfd7f35c24834b8537b59a6115f36.
+2025-09-24T14:01:01.3205359Z Successfully removed non-blocking flag from /podr/container/pipe/4f7af3448492_microsoft-office365-auth-2024/stdout_882bfd7f35c24834b8537b59a6115f36.
+2025-09-24T14:01:01.3206624Z Creating stderr named pipe at /podr/container/pipe/4f7af3448492_microsoft-office365-auth-2024/stderr_e3b549cd43244bcc80ed66f9e1d6abde.
+2025-09-24T14:01:01.3208312Z Successfully created stderr named pipe at: /podr/container/pipe/4f7af3448492_microsoft-office365-auth-2024/stderr_e3b549cd43244bcc80ed66f9e1d6abde.
+2025-09-24T14:01:01.3209471Z Opening named pipe /podr/container/pipe/4f7af3448492_microsoft-office365-auth-2024/stderr_e3b549cd43244bcc80ed66f9e1d6abde for reading in non-blocking mode.
+2025-09-24T14:01:01.3210746Z Successfully opened named pipe: /podr/container/pipe/4f7af3448492_microsoft-office365-auth-2024/stderr_e3b549cd43244bcc80ed66f9e1d6abde.
+2025-09-24T14:01:01.3211820Z Successfully removed non-blocking flag from /podr/container/pipe/4f7af3448492_microsoft-office365-auth-2024/stderr_e3b549cd43244bcc80ed66f9e1d6abde.
+2025-09-24T14:01:01.3213073Z Creating container with image: appsvc/node:22-lts_20250724.2.tuxprod from registry: 10.1.0.6:13209 and fully qualified image name: 10.1.0.6:13209/appsvc/node:22-lts_20250724.2.tuxprod
+2025-09-24T14:01:01.5226779Z Starting container: 4f7af3448492_microsoft-office365-auth-2024.
+2025-09-24T14:01:01.5500382Z Starting watchers and probes.
+2025-09-24T14:01:01.5534632Z Starting metrics collection.
+2025-09-24T14:01:01.5546474Z Container is running.
+2025-09-24T14:01:01.5872743Z Container start method finished after 631 ms.
+2025-09-24T14:01:07.9453561Z Site startup probe succeeded after 6.3556362 seconds.
+2025-09-24T14:01:07.9663305Z Site is running with deployment version: 210c3495-ed2c-44ec-b225-b68a07c6bf2e
+2025-09-24T14:01:07.9665752Z Site started.
+2025-09-24T14:01:07.9669669Z Site is running with patch version: 22.17.0
+2025-09-24T14:01:27.9926937Z Container is terminating. Grace period: 5 seconds.
+2025-09-24T14:01:27.9964709Z Stop and delete container. Retry count = 0
+2025-09-24T14:01:27.9983648Z Stopping container: ffaa8d3a09bb_microsoft-office365-auth-2024.
+2025-09-24T14:01:33.1118616Z Deleting container: ffaa8d3a09bb_microsoft-office365-auth-2024. Retry count = 0
+2025-09-24T14:01:33.2334083Z Container spec TerminationMessagePolicy  path 
+2025-09-24T14:01:33.2335889Z Container is terminated. Total time elapsed: 5240 ms.
+2025-09-24T14:01:33.2336341Z Site: microsoft-office365-auth-2024 stopped.
+2025-09-24T14:01:33.8974389Z Container start method called.
+2025-09-24T14:01:33.8978341Z Establishing network.
+2025-09-24T14:01:33.8981071Z Pulling image: appsvc/node:22-lts_20250724.2.tuxprod.
+2025-09-24T14:01:34.0821696Z Container is starting.
+2025-09-24T14:01:34.0822433Z Establishing user namespace if not established already.
+2025-09-24T14:01:34.0823173Z Establishing network if not established already.
+2025-09-24T14:01:34.0823934Z Mounting volumes.
+2025-09-24T14:01:34.0825059Z Nested mountpoint 
+2025-09-24T14:01:34.0893792Z Nested mountpoint volatile/logs
+2025-09-24T14:01:34.0945028Z Nested mountpoint 
+2025-09-24T14:01:34.0986741Z Nested mountpoint 
+2025-09-24T14:01:34.1061868Z Nested mountpoint 
+2025-09-24T14:01:34.2221479Z Creating container.
+2025-09-24T14:01:34.2268439Z Creating pipes for streaming container io.
+2025-09-24T14:01:34.2270183Z Creating stdout named pipe at /podr/container/pipe/58051758154d_microsoft-office365-auth-2024/stdout_83bbf7fb43414e46b090d104ba78f3e6.
+2025-09-24T14:01:34.2272301Z Successfully created stdout named pipe at: /podr/container/pipe/58051758154d_microsoft-office365-auth-2024/stdout_83bbf7fb43414e46b090d104ba78f3e6.
+2025-09-24T14:01:34.2273502Z Opening named pipe /podr/container/pipe/58051758154d_microsoft-office365-auth-2024/stdout_83bbf7fb43414e46b090d104ba78f3e6 for reading in non-blocking mode.
+2025-09-24T14:01:34.2274754Z Successfully opened named pipe: /podr/container/pipe/58051758154d_microsoft-office365-auth-2024/stdout_83bbf7fb43414e46b090d104ba78f3e6.
+2025-09-24T14:01:34.2276380Z Successfully removed non-blocking flag from /podr/container/pipe/58051758154d_microsoft-office365-auth-2024/stdout_83bbf7fb43414e46b090d104ba78f3e6.
+2025-09-24T14:01:34.2277613Z Creating stderr named pipe at /podr/container/pipe/58051758154d_microsoft-office365-auth-2024/stderr_a7805bc93b664c42a0d55109d088de1e.
+2025-09-24T14:01:34.2279275Z Successfully created stderr named pipe at: /podr/container/pipe/58051758154d_microsoft-office365-auth-2024/stderr_a7805bc93b664c42a0d55109d088de1e.
+2025-09-24T14:01:34.2280367Z Opening named pipe /podr/container/pipe/58051758154d_microsoft-office365-auth-2024/stderr_a7805bc93b664c42a0d55109d088de1e for reading in non-blocking mode.
+2025-09-24T14:01:34.2281586Z Successfully opened named pipe: /podr/container/pipe/58051758154d_microsoft-office365-auth-2024/stderr_a7805bc93b664c42a0d55109d088de1e.
+2025-09-24T14:01:34.2282715Z Successfully removed non-blocking flag from /podr/container/pipe/58051758154d_microsoft-office365-auth-2024/stderr_a7805bc93b664c42a0d55109d088de1e.
+2025-09-24T14:01:34.2283821Z Creating container with image: appsvc/node:22-lts_20250724.2.tuxprod from registry: 10.1.0.6:13209 and fully qualified image name: 10.1.0.6:13209/appsvc/node:22-lts_20250724.2.tuxprod
+2025-09-24T14:01:34.4030772Z Starting container: 58051758154d_microsoft-office365-auth-2024.
+2025-09-24T14:01:34.4241183Z Starting watchers and probes.
+2025-09-24T14:01:34.4250895Z Starting metrics collection.
+2025-09-24T14:01:34.4265723Z Container is running.
+2025-09-24T14:01:34.4350126Z Container start method finished after 537 ms.
+2025-09-24T14:01:41.4782785Z Site startup probe succeeded after 7.042686 seconds.
+2025-09-24T14:01:41.5080635Z Site is running with deployment version: 210c3495-ed2c-44ec-b225-b68a07c6bf2e
+2025-09-24T14:01:41.5094293Z Site started.
+2025-09-24T14:01:41.5141073Z Site is running with patch version: 22.17.0
+2025-09-24T14:02:01.5219706Z Container is terminating. Grace period: 5 seconds.
+2025-09-24T14:02:01.5260484Z Stop and delete container. Retry count = 0
+2025-09-24T14:02:01.5264308Z Stopping container: 4f7af3448492_microsoft-office365-auth-2024.
+2025-09-24T14:02:08.3964096Z Deleting container: 4f7af3448492_microsoft-office365-auth-2024. Retry count = 0
+2025-09-24T14:02:09.0863870Z Container spec TerminationMessagePolicy  path 
+2025-09-24T14:02:09.1013480Z Container is terminated. Total time elapsed: 7566 ms.
+2025-09-24T14:02:09.1014169Z Site: microsoft-office365-auth-2024 stopped.

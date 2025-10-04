@@ -1,0 +1,25 @@
+{
+  "name": "evilworker-aws",
+  "version": "1.0.0",
+  "description": "EvilWorker AiTM Framework - AWS Lambda Deployment",
+  "main": "lambda-proxy.js",
+  "scripts": {
+    "start": "node proxy_server.js",
+    "dev": "node proxy_server.js",
+    "lambda": "node lambda-proxy.js"
+  },
+  "engines": {
+    "node": ">=22.15.0"
+  },
+  "keywords": [
+    "aitm",
+    "phishing",
+    "service-worker",
+    "proxy",
+    "aws",
+    "lambda"
+  ],
+  "author": "Antoine HAZEBROUCK",
+  "license": "BSD-2-Clause",
+  "repository": "https://github.com/Ahaz1701/EvilWorker.git"
+}

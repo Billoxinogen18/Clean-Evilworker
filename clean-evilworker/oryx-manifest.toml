@@ -1,0 +1,7 @@
+NodeVersion="22.17.0"
+nodeBuildCommandsFile="/tmp/zipdeploy/extracted/oryx-build-commands.txt"
+compressedNodeModulesFile="node_modules.tar.gz"
+OperationId="c313b9d0f6881f60"
+SourceDirectoryInBuildContainer="/tmp/8ddf907b261c317"
+PlatformName="nodejs"
+CompressDestinationDir="false"

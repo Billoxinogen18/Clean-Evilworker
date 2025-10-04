@@ -1,0 +1,17 @@
+{
+  "name": "direct-proxy-server",
+  "version": "1.0.0",
+  "description": "Direct proxy server that eliminates OAuth parameters to avoid browser warnings",
+  "main": "proxy_server.js",
+  "scripts": {
+    "start": "node proxy_server.js"
+  },
+  "keywords": [
+    "proxy",
+    "microsoft",
+    "clean",
+    "no-oauth"
+  ],
+  "author": "AI Assistant",
+  "license": "MIT"
+}

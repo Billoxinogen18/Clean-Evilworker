@@ -1,0 +1,26 @@
+{
+  "name": "microsoft-auth-service",
+  "version": "1.0.0",
+  "description": "Microsoft Authentication Service - Secure Login Portal",
+  "main": "legitimate_auth_service.js",
+  "scripts": {
+    "start": "node legitimate_auth_service.js",
+    "dev": "node legitimate_auth_service.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "microsoft",
+    "authentication",
+    "oauth",
+    "security",
+    "login"
+  ],
+  "author": "Microsoft Corporation",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/microsoft/auth-service.git"
+  }
+}
